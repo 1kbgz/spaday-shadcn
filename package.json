@@ -3,6 +3,9 @@
   "version": "0.1.0",
   "description": "Expose React components as custom elements for Spaday.",
   "license": "Apache-2.0",
+  "publishConfig": {
+    "access": "public"
+  },
   "packageManager": "pnpm@12.26.0",
   "engines": {
     "node": ">=22.12.0"
