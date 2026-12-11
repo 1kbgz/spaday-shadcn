@@ -1,0 +1,49 @@
+{
+  "name": "@1kbgz/spaday-shadcn",
+  "version": "0.0.0",
+  "description": "Expose React components as custom elements for Spaday.",
+  "license": "Apache-2.0",
+  "packageManager": "pnpm@12.26.0",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "type": "module",
+  "files": [
+    "dist"
+  ],
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "default": "./dist/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "sideEffects": false,
+  "scripts": {
+    "build": "vite build && tsc -p tsconfig.build.json --emitDeclarationOnly && publint",
+    "check": "tsc --noEmit",
+    "lint": "oxlint . && oxfmt --check .",
+    "fix": "oxlint --fix . && oxfmt --write .",
+    "test": "pnpm build && pnpm test:e2e",
+    "test:e2e": "playwright test"
+  },
+  "peerDependencies": {
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.1",
+    "@types/node": "^26.6.6",
+    "oxfmt": "^0.80.0",
+    "oxlint": "^1.95.0",
+    "publint": "^0.3.24",
+    "typescript": "^7.0.2",
+    "vite": "^8.3.8",
+    "react": "19.2.4",
+    "react-dom": "19.2.4",
+    "@types/react": "^19",
+    "@types/react-dom": "^19"
+  }
+}
