@@ -1,5 +1,5 @@
 # Changes here will be overwritten by Copier
-_commit: 6182c2f
+_commit: 7a254b7
 _src_path: https://github.com/python-project-templates/base.git
 add_extension: uitk-webawesome
 brand_name: Spaday
@@ -9,3 +9,4 @@ github: 1kbgz
 package_name: '@1kbgz/spaday-shadcn'
 project_description: Expose React components as custom elements for Spaday.
 project_name: spaday-shadcn
+
